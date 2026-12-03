@@ -5,7 +5,7 @@ import { useTypewriter } from '../hooks/useTypewriter';
 import type { RecState } from '../hooks/useRecognition';
 
 function TypedLine({ text }: { text: string }) {
-  const typed = useTypewriter(text, 45, true);
+  const typed = useTypewriter(text, 90, true);
   return (
     <p className="mt-5 min-h-[46px] max-w-[600px] text-center text-[14px] leading-relaxed text-[color:var(--ink2)]">
       {typed}

@@ -86,7 +86,7 @@ export function useRecognition(onFinal: (text: string) => void) {
             } catch {
               /* noop */
             }
-          }, 8000);
+          }, 1000);
         };
 
         rec.onerror = (e: any) => {

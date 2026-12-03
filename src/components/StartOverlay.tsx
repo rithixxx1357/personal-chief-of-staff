@@ -27,7 +27,7 @@ export default function StartOverlay({
         >
           <VoiceSphere accent="#E11D48" state="idle" size={132} />
 
-          <div className="label mt-8">ApexForge 2K26 · SIMATS Engineering, Chennai</div>
+          <div className="label mt-8">Your Personal Agent</div>
           <h1 className="mt-2 text-center text-[54px] font-light leading-[1.02] tracking-[-0.04em] text-[color:var(--ink)] sm:text-[64px]">
             Exztra
           </h1>
