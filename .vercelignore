@@ -1,0 +1,6 @@
+exztra-dist.zip
+serve-zip.cjs
+serve-zip.js
+dist
+node_modules
+*.log
