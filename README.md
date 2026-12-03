@@ -31,7 +31,7 @@ Every one of the 18 agents is reachable by name or topic. Press **Esc** to go ba
 ## What is real and what is scripted
 
 - **Real:** all rendering, charts, sorting, hover tooltips, typing, approvals, activity log, keyboard handling, and the speech synthesis / recognition plumbing.
-- **Scripted:** every spoken line and every number. All figures reconcile with the November 2026 P&L: revenue ₹4.82 Cr, cost ₹4.24 Cr, profit ₹58.0 L, ₹1.46 Cr overdue across 7 invoices, ₹52 L revenue gap (₹38 L Line 2 + ₹14 L milestone).
+- **Scripted:** every spoken line and every number. All figures reconcile with the December 2026 P&L: revenue ₹4.82 Cr, cost ₹4.24 Cr, profit ₹58.0 L, ₹1.46 Cr overdue across 7 invoices, ₹52 L revenue gap (₹38 L Line 2 + ₹14 L milestone).
 - **No network calls** after the bundle loads. Inter is bundled locally via `@fontsource/inter`; no Google Fonts, no API keys, no analytics.
 
 ## Voice
